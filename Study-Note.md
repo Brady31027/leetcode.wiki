@@ -1,7 +1,7 @@
 Java Notebook
 
 * List
-* * ArrayList v.s. LinkedList
-* * List v.s. Array
+** ArrayList v.s. LinkedList
+** List v.s. Array
 * Set
-* * HashSet v.s. TreeSet
+** HashSet v.s. TreeSet
