@@ -13,7 +13,7 @@ git commit -m "remove dir"
 git push origin master
 </pre>
 
-Remove repo but keep loca;
+Remove repo but keep local
 <pre>
 git rm --cached file1.txt
 git commit -m "remove file1.txt from remote repo"
