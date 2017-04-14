@@ -51,6 +51,13 @@ System.out.println(sb.toString()); // This is only a simple test
 所以 Performance 上， 通常 StringBuilder > StringBuffer > String 。
 
 後話，[ptt](https://www.ptt.cc/bbs/java/M.1364828865.A.4B7.html) 上有一篇 follow up，寫得很棒！
+主要是在講，不要在 loop 裡面做字串串接的動作，原因不是 String/StringBuilder的效能，
+而是每次 iteration 都會開出新的 String/StringBuilder 實體，會變成效能瓶頸。
+以 Reverse String 這題來講，其實不用直接硬刻一個 loop，直接用下面的寫法就可以了
+<pre>
+StringBuilder sb = new StringBuilder(s);
+return sb.reverse().toString();
+</pre>
 
 結論：刷 Leetcode 請愛用 StringBuilder。
 
