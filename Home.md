@@ -1,3 +1,7 @@
-# Python Study Note
+***
 
-# Java Study Note
+### Python Study Note
+
+***
+
+### Java Study Note
