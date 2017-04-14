@@ -4,4 +4,5 @@
     * List v.s. Array
   * Set
     * HashSet v.s. TreeSet
-  * StringBuilder
+  * String 
+    * String v.s. StringBuffer v.s StringBuilder
