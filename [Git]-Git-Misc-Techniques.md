@@ -1,4 +1,4 @@
-### git remove // [StackOverflow](http://stackoverflow.com/questions/2047465/how-can-i-delete-a-file-from-git-repo)
+### git remove : [StackOverflow](http://stackoverflow.com/questions/2047465/how-can-i-delete-a-file-from-git-repo)
 
 Remove both local and repo
 <pre>
@@ -6,6 +6,7 @@ git rm file1.txt
 git commit -m "remove file1.txt"
 git push origin master
 </pre>
+or
 <pre>
 git rm -r dir/
 git commit -m "remove dir"
