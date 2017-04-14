@@ -1,4 +1,3 @@
-# Java Notebook
 * Data Structure
   * List
     * ArrayList v.s. LinkedList
