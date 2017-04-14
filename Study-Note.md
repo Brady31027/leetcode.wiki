@@ -1,5 +1,3 @@
-# Python Notebook
-
 # Java Notebook
 * Data Structure
   * List
