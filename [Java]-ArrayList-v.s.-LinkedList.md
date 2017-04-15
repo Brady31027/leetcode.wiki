@@ -4,6 +4,8 @@ List<String> arrayList= new ArrayList<String>();
 List<String> linkedList = new LinkedList<String>();
 </pre>
 
+實作上，LinkedList 是一條 double-linked list，ArrayList 就是...痾...Array (VA 看起來連續的那種 array)
+
 Performance 根據 [StackOverflow](http://stackoverflow.com/questions/322715/when-to-use-linkedlist-over-arraylist)
 
 
@@ -17,3 +19,5 @@ Performance 根據 [StackOverflow](http://stackoverflow.com/questions/322715/whe
 |insert after an item| O(N)      | O(1)       |  add(i, v) /* 找到 i 的complexity另計 */   |
           
 § ArrayLists are good for write-once-read-many or appenders, but bad at add/remove from the front or middle.
+
+結論:需要在 List 中間大量加入/刪除 element 時，用 LinkedList 較快，否則一般存取使用 ArrayList。
