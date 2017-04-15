@@ -1,7 +1,6 @@
 * Data Structure
   * List
-    * ArrayList v.s. LinkedList
-    * List v.s. Array
+    * [ArrayList v.s. LinkedList](https://github.com/Brady31027/leetcode/wiki/%5BJava%5D-ArrayList-v.s.-LinkedList)
   * Set
     * HashSet v.s. TreeSet
   * String 
