@@ -59,5 +59,8 @@ StringBuilder sb = new StringBuilder(s);
 return sb.reverse().toString();
 </pre>
 
+另外，遇到很長的 String，用一個 loop 逐一 traverse 當中的 char，使用 charAt(i) 比較花時間，
+建議的方法是在 loop 之前先把整個 String 透過 toCharArray() 的方式整個轉成 char[]，loop時直接透過 index 來存取。
+
 結論：刷 Leetcode 請愛用 StringBuilder。
 
