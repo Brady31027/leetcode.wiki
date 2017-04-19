@@ -11,3 +11,6 @@
     * Comparison
       * [ArrayList v.s. LinkedList](https://github.com/Brady31027/leetcode/wiki/%5BJava%5D-ArrayList-v.s.-LinkedList)
       * HashSet v.s. TreeSet
+
+* Misc Coding Notes
+  * Diamond Problem
