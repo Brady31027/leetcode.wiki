@@ -1,7 +1,13 @@
 * Data Structure
-  * List
-    * [ArrayList v.s. LinkedList](https://github.com/Brady31027/leetcode/wiki/%5BJava%5D-ArrayList-v.s.-LinkedList)
-  * Set
-    * HashSet v.s. TreeSet
-  * String 
-    * [String v.s. StringBuffer v.s. StringBuilder](https://github.com/Brady31027/leetcode/wiki/%5BJava%5D-String-v.s.-StringBuffer-v.s.-StringBuilder)
+  * Array and String
+      * Comparison
+        * [String v.s. StringBuffer v.s. StringBuilder](https://github.com/Brady31027/leetcode/wiki/%5BJava%5D-String-v.s.-StringBuffer-v.s.-StringBuilder)
+
+  * Collections
+      * ArrayList
+      * LinkedList
+      * HashSet
+      * TreeSet
+    * Comparison
+      * [ArrayList v.s. LinkedList](https://github.com/Brady31027/leetcode/wiki/%5BJava%5D-ArrayList-v.s.-LinkedList)
+      * HashSet v.s. TreeSet
