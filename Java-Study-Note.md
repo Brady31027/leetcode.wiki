@@ -13,4 +13,4 @@
       * HashSet v.s. TreeSet
 
 * OOP Coding Notes
-  * Diamond Problem
+  * [Diamond Problem](https://github.com/Brady31027/leetcode/wiki/Diamond-Problem)
