@@ -13,5 +13,5 @@
       * HashSet v.s. TreeSet
 
 * OOP Coding Notes
-  * Data Encapsulation 
+  * [Data Encapsulation](https://github.com/Brady31027/leetcode/wiki/Data-Encapsulation)  
   * [Diamond Problem](https://github.com/Brady31027/leetcode/wiki/Diamond-Problem)
