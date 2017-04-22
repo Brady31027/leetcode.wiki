@@ -21,6 +21,10 @@
   * SQLite Database
 
 * Threads
+  * Thread v.s. Runable
+    * Runable is an Interface
+    * Thread is a class implementing Runable
+    * Usage: extend the Thread class or implement the Runable interface
 
 * Java8 Features
   * Lambda Expression
