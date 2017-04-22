@@ -25,6 +25,8 @@
     * Runable is an Interface
     * Thread is a class implementing Runable
     * Usage: extend the Thread class or implement the Runable interface
+  * Synchronized
+  * wait(), join(), and notify()
 
 * Java8 Features
   * Lambda Expression
