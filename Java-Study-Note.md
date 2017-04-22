@@ -15,3 +15,7 @@
 * OOP Coding Notes
   * [Data Encapsulation](https://github.com/Brady31027/leetcode/wiki/Data-Encapsulation)  
   * [Diamond Problem](https://github.com/Brady31027/leetcode/wiki/Diamond-Problem)
+
+* Data Storage
+  * Write to/ Read from Text File
+  * SQLite Database
