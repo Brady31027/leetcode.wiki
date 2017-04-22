@@ -19,3 +19,14 @@
 * Data Storage
   * Write to/ Read from Text File
   * SQLite Database
+
+* Threads
+
+* Java8 Features
+  * Lambda Expression
+    * Use Lambda Expression with Collections (ArrayList, LinkedList, ...etc)
+  * Collection Filter
+  * Static and Default functions in Interface
+  * Functional Interface
+  * StringJoiner
+  * Run JavaScript codes
