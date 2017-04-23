@@ -24,7 +24,8 @@
   * Thread v.s. Runable
     * Runable is an Interface
     * Thread is a class implementing Runable
-    * Usage: extend the Thread class or implement the Runable interface
+    * Usage1: extend the Thread class or implement the Runable interface
+    * Usage2: Run a runable, or start a thread
   * Synchronized
   * wait(), join(), and notify()
 
