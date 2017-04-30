@@ -38,5 +38,5 @@ BIT 起手式是透過大小不一長度為 2 based 的子序列來分割原始�
 ![bit](https://www.hrwhisper.me/wp-content/uploads/2015/11/fenwick_tree_binary_index_tree.jpg)  
 
 幾個節點特性：
-* 若節點 x 為 left child，則 parent 為 x - getLowestBit(x)
-* 若節點 x 為 right child，則 parent 為 x + getLowestBit(x)
+* 若節點 x 為 left child，則 parent 為 x + getLowestBit(x)
+* 若節點 x 為 right child，則 parent 為 x - getLowestBit(x)
