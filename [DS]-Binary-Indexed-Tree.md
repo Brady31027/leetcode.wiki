@@ -1,7 +1,10 @@
-binary indexed tree (BIT) 基本是 array。   
+binary indexed tree (BIT) 基本是 array。    
+  
 用途是計算數列區間的和，限制是不可對數列做加點或減點 (數列長度不可變)，但點得值可以改變。  
-
+  
 探討 BIT 之前要先了解一些 bit manipulation 的手法  
+
+***  
 * getLowestOne()
 * ```python
     x = 5 # 0b101
@@ -27,4 +30,13 @@ binary indexed tree (BIT) 基本是 array。
      numberAfterRemovingLowestOne = x & (x - 1 )
      # which is equal to x - getLowestOne(x)
     ```
+***
+BIT 起手式是透過大小不一長度為 2 based 的子序列來分割原始序列  
+  
+下圖 x 軸表示 x 值， y 軸表示 getLowestOne(x) 的值，這兩個維度可以組成一顆 BIT  
 
+![bit](https://www.hrwhisper.me/wp-content/uploads/2015/11/fenwick_tree_binary_index_tree.jpg)  
+
+幾個節點特性：
+* 若節點 x 為 left child，則 parent 為 x - getLowestBit(x)
+* 若節點 x 為 right child，則 parent 為 x + getLowestBit(x)
