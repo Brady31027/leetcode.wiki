@@ -40,3 +40,16 @@ BIT 起手式是透過大小不一長度為 2 based 的子序列來分割原始�
 幾個節點特性：
 * 若節點 x 為 left child，則 parent 為 x + getLowestBit(x)
 * 若節點 x 為 right child，則 parent 為 x - getLowestBit(x)
+
+應用：
+* 算 sum
+  * 往左走，直到 starting point of the sum range
+  * E.g. sumRange(1, 6) = element[1] + element[2] + ... + element[6]
+    * sumRange(1, 6) = segment(1, 4) + segment(5, 6)
+      * segment(1, 4) = element[1] + element[2] + ... + element[4]
+      * segment(5, 6) = element[5] + element[6]
+      * 重申一次，為什麼把 sumRange(1, 6) 拆成 sumRange(1, 4) 和 sumRange(5, 6)?
+        * 因為 segment 長度為 2 based，透過 getLowestOne() & getNumberAfterRemovingLowestOne() 拆解
+* Update element 的值
+  * 往右走，將沿途的所有 element 做相對應的修改
+  * E.g. element[2] = element[2] + 1
