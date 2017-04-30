@@ -43,7 +43,7 @@ BIT 起手式是透過大小不一長度為 2 based 的子序列來分割原始�
 
 應用：
 * 算 sum
-  * 往左走，直到 starting point of the sum range
+  * 往左走，把自己當作 right child
   * E.g. sumRange(1, 6) = element[1] + element[2] + ... + element[6]
     * sumRange(1, 6) = segment(1, 4) + segment(5, 6)
       * segment(1, 4) = element[1] + element[2] + ... + element[4]
@@ -51,5 +51,4 @@ BIT 起手式是透過大小不一長度為 2 based 的子序列來分割原始�
       * 重申一次，為什麼把 sumRange(1, 6) 拆成 sumRange(1, 4) 和 sumRange(5, 6)?
         * 因為 segment 長度為 2 based，透過 getLowestOne() & getNumberAfterRemovingLowestOne() 拆解
 * Update element 的值
-  * 往右走，將沿途的所有 element 做相對應的修改
-  * E.g. element[2] = element[2] + 1
+  * 往右走，把自己當作 left child
