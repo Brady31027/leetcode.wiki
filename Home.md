@@ -1,4 +1,4 @@
-### [Study Group]()
+### [Study Group](https://github.com/Brady31027/leetcode/wiki/%5BStudy-Group%5D-Progress-and-Record)
 
 ***
 
