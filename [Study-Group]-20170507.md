@@ -3,9 +3,28 @@ POC, MJ, and Brady
 ***
   
 #### Presentation
-Brady
+**Brady**
+* No.136 Single Number
+* No.137 Single Number II
+* No.190 Reverse Bits
+* No.191 Number of 1 Bits
+* No.201 Bitwise AND of Numbers Range
+* No.231 Power of Two
+* No.260 Single Number III
+* No.268 Missing Number 
+* No.318 Maximum Product of Word Lengths
+* No.342 Power of Four
 
-MJ
+(Following questions will be presented next week)  
+No.371 Sum of Two Integers  
+No.389 Find the Difference  
+No.393 UTF-8 Validation  
+No.401 Binary Watch  
+No.461 Hamming Distance  
+No.462 Minimum Moves to Equal Array Elements II  
+No.477 Total Hamming Distance  
+  
+**MJ**
 
-POC
+**POC**
 
