@@ -7,6 +7,7 @@ POC, MJ, and Brady
 * No.136 Single Number
 * No.137 Single Number II
 * No.190 Reverse Bits
+  * use ~ ?
 * No.191 Number of 1 Bits
 * No.201 Bitwise AND of Numbers Range
 * No.231 Power of Two
