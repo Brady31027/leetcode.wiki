@@ -30,3 +30,5 @@ No.477 Total Hamming Distance
 
 **POC**
 
+* Design Pattern -- Strategy
+
