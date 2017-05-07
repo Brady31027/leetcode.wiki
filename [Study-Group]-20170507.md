@@ -31,6 +31,7 @@ No.477 Total Hamming Distance
   * Tree to Array
     * Complete binary tree -> p(n), lc(2n), rc(2n+1)
     * Try to traverse tree in-orderly, pre-orderly, and post-orderly via iteration
+  * N-ary tree
 
 **POC**
 
