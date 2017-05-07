@@ -27,8 +27,13 @@ No.462 Minimum Moves to Equal Array Elements II
 No.477 Total Hamming Distance  
   
 **MJ**
+* Tree
+  * Tree to Array
+    * Complete binary tree -> p(n), lc(2n), rc(2n+1)
+    * Try to traverse tree in-orderly, pre-orderly, and post-orderly via iteration
 
 **POC**
 
 * Design Pattern -- Strategy
+* Algorithm -- Quick Sort
 
