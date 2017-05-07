@@ -10,6 +10,7 @@ POC, MJ, and Brady
   * use ~ ?
 * No.191 Number of 1 Bits
 * No.201 Bitwise AND of Numbers Range
+  * consider the the starting and ending point
 * No.231 Power of Two
 * No.260 Single Number III
 * No.268 Missing Number 
