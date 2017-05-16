@@ -6,7 +6,7 @@
 
 ***
 
-### Python Study Note
+### [Python Study Note](https://github.com/Brady31027/leetcode/wiki/%5BPython%5D-Python-Study-Note)
 
 ***
 
