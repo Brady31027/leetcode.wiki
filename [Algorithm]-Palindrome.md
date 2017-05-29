@@ -1,0 +1,2 @@
+#### References  
+* http://www.csie.ntnu.edu.tw/~u91029/Palindrome.html
