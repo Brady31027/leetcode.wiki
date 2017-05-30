@@ -19,7 +19,7 @@
     * Given a palindromic string s, then s[i : i-z(i) - 1 : -1] == s[i : i+z(i) + 1 : 1]
       * if len(s) % 2 == 1: e.g. "aba", z(1) = 2 // ab  a 
       * if len(s) % 2 == 0: e.g. "cccc", z(1) == z(2) = 1 (**BUG**)
-      * Conclusion: This method is not suitable for string with even length
+      * Conclusion: This method is not suitable to string with even length
       * Preprocessing: Add a constant char to the middle of every two chars
         * Because odd strings have even spaces, even strings have odd spaces
         * Odd + Even = Odd; Even + Odd = Odd
