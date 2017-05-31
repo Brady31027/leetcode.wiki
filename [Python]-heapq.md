@@ -40,8 +40,8 @@ This module implements heap queue a.k.a. priority queue. Heap is a binary tree i
   * key=str.lower Equivalent to: sorted(iterable, key=key)[:n]
 * Performance hint
 * <pre>
-    heapq.nlargest() and heapq.nsmallest() perform best for smaller values of n !!
-    For larger values, it is more efficient to use the sorted() function !!
-    Also, when n==1, it is more efficient to use the built-in min() and max() functions !!
-    If repeated usage of these functions is required, consider turning the iterable into an actual heap !!
+    heapq.nlargest() and heapq.nsmallest() perform best for smaller values of n  
+    For larger values, it is more efficient to use the sorted() function   
+    Also, when n==1, it is more efficient to use the built-in min() and max() functions   
+    If repeated usage of these functions is required, consider turning the iterable into an actual heap   
   </pre>
