@@ -1,7 +1,7 @@
 ### collections
 * defaultdict
 * Counter
-* [deque]()
+* [deque](https://github.com/Brady31027/leetcode/wiki/%5BPython%5D-deque)
 
 ### itertools
 * count
