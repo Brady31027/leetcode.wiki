@@ -1,6 +1,7 @@
 ### collections
 * defaultdict
 * Counter
+* [deque]()
 
 ### itertools
 * count
