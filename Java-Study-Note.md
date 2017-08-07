@@ -2,8 +2,12 @@
   * In-place sorting
     ```java
       Arrays.sort(arrs);
-    ```
+    ```  
+  * Bit manipulation 
+    * unsigned right-shift: >>>
+    * signed right-shift: >>
 
+  
 * Data Structure
   * Array and String
       * Comparison
