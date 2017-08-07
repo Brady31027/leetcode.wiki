@@ -1,3 +1,9 @@
+* Algorithm  
+  * In-place sorting
+    ```java
+      Arrays.sort(arrs);
+    ```
+
 * Data Structure
   * Array and String
       * Comparison
